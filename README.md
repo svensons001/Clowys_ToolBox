@@ -10,6 +10,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [Proxmox-Backup-Server-Docker](https://github.com/svensons001/Proxmox-Backup-Server-Docker) — a community Docker Compose template with protected-secret handling and datastore-mount safety checks. No backup archives or datastore contents are included.
 
+## ClamAV Network File Scanner
+
+[ClamAV-Network-File-Scanner](https://github.com/svensons001/ClamAV-Network-File-Scanner) — a standalone Docker Compose project for manually scanning configured fileshares with ClamAV. Secrets, SSH keys, scan results, and signature data are excluded.
+
 ## Related project
 
 [Obsidian Ignis Container](https://github.com/svensons001/obsidian-ignis-container) — Docker Compose deployment configuration and an English setup guide. The repository is currently private, so access is limited.
