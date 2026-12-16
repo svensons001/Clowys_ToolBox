@@ -14,6 +14,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [ClamAV-Network-File-Scanner](https://github.com/svensons001/ClamAV-Network-File-Scanner) — a standalone Docker Compose project for manually scanning configured fileshares with ClamAV. Secrets, SSH keys, scan results, and signature data are excluded.
 
+## OpenRGB Docker GUI
+
+[OpenRGB-Docker](https://github.com/svensons001/OpenRGB-Docker) — a Docker Compose template for the browser-based OpenRGB GUI with explicit HID device passthrough. Local device mappings and profiles are not included.
+
 ## Related project
 
 [Obsidian Ignis Container](https://github.com/svensons001/obsidian-ignis-container) — Docker Compose deployment configuration and an English setup guide. The repository is currently private, so access is limited.
