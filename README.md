@@ -6,6 +6,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [ComfyUI-ROCm-Container](https://github.com/svensons001/ComfyUI-ROCm-Container) — the standalone Docker Compose project for running ComfyUI with AMD GPUs through ROCm.
 
+## Proxmox Backup Server Docker
+
+[Proxmox-Backup-Server-Docker](https://github.com/svensons001/Proxmox-Backup-Server-Docker) — a community Docker Compose template with protected-secret handling and datastore-mount safety checks. No backup archives or datastore contents are included.
+
 ## Related project
 
 [Obsidian Ignis Container](https://github.com/svensons001/obsidian-ignis-container) — Docker Compose deployment configuration and an English setup guide. The repository is currently private, so access is limited.
