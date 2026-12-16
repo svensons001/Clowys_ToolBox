@@ -30,6 +30,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [BTCMiner-x86_64-Container (private)](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner. Repository access is restricted.
 
+## BTC Tool Miner App (private)
+
+[BTC Tool Miner (private)](https://github.com/svensons001/BTC_Tool_Miner) — experimental Android BTC miner app with ARMv7 and ARM64/x86_64 build targets. Repository access is restricted.
+
 ## Proxmox BTC Miner LXC Helper
 
 [Proxmox BTC Miner Helper (private)](https://github.com/svensons001/proxmox-btcminer-helper) — A Proxmox helper for a fresh native Ubuntu miner LXC and its local dashboard. Repository access is restricted.
