@@ -2,9 +2,9 @@
 
 A collection of helpful tools by Clowy is in the works. More details coming soon.
 
-## ComfyUI container
+## ComfyUI ROCm Container
 
-[ComfyUI ROCm Container](comfyui-container/README.md) — a Docker Compose setup for running ComfyUI with AMD GPUs through ROCm.
+[ComfyUI-ROCm-Container](https://github.com/svensons001/ComfyUI-ROCm-Container) — the standalone Docker Compose project for running ComfyUI with AMD GPUs through ROCm.
 
 ## Related project
 
