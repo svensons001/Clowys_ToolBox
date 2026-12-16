@@ -26,6 +26,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [BTCMiner-Raspberry-Container (private)](https://github.com/svensons001/BTCMiner-Raspberry-Container) — a cleaned ARM64 Docker project reconstructed from a Raspberry Pi image. Repository access is restricted.
 
+## BTC Miner x86_64 Container
+
+[BTCMiner-x86_64-Container (private)](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner. Repository access is restricted.
+
 ## Proxmox BTC Miner LXC Helper
 
 [Proxmox BTC Miner Helper (private)](https://github.com/svensons001/proxmox-btcminer-helper) — A Proxmox helper for a fresh native Ubuntu miner LXC and its local dashboard. Repository access is restricted.
