@@ -22,6 +22,10 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 
 [Obsidian Ignis Container](https://github.com/svensons001/obsidian-ignis-container) — Docker Compose deployment configuration and an English setup guide. The repository is currently private, so access is limited.
 
+## Raspberry Pi BTC Miner Container
+
+[BTCMiner-Raspberry-Container (private)](https://github.com/svensons001/BTCMiner-Raspberry-Container) — a cleaned ARM64 Docker project reconstructed from a Raspberry Pi image. Repository access is restricted.
+
 ## Proxmox BTC Miner LXC Helper
 
 [Proxmox BTC Miner Helper (private)](https://github.com/svensons001/proxmox-btcminer-helper) — A Proxmox helper for a fresh native Ubuntu miner LXC and its local dashboard. Repository access is restricted.
