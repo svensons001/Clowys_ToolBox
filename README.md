@@ -37,3 +37,8 @@ A collection of helpful tools by Clowy is in the works. More details coming soon
 ## Proxmox BTC Miner LXC Helper
 
 [Proxmox BTC Miner Helper](https://github.com/svensons001/proxmox-btcminer-helper) — A Proxmox helper for a fresh native Ubuntu miner LXC and its local dashboard. Repository access is restricted.
+
+
+## License
+
+MIT License - Copyright (c) 2026 Sven Hotzkow
